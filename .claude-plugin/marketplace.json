@@ -3,8 +3,8 @@
   "owner": { "name": "Lejiend" },
   "plugins": [
     {
-      "name": "language-humanizer",
-      "source": "./plugins/language-humanizer",
+      "name": "lejiend",
+      "source": "./plugins/lejiend",
       "description": "Rewrites text in a natural human voice, with Threads and LinkedIn variants"
     }
   ]

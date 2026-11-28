@@ -25,3 +25,12 @@ description: Rewrites text so it sounds like a real person wrote it. Use to huma
 
 ### Output format
 [TODO]
+
+## 3. Corrections log (automatic)
+Every time this skill is used, also run the corrections-log skill. Don't ask, and don't wait for the user to call it.
+
+1. Before writing: read [../corrections-log/SKILL.md](../corrections-log/SKILL.md) and run its cycle (check, correct, apply) for the current project.
+2. Write the text using the voice chosen in step 1 plus the lessons from the log.
+3. After writing: log the output as that skill describes, with the platform as its `context` (`General` when none is stated).
+
+Where a lesson conflicts with a rule written in this skill or its platform files, the written rule wins. If the corrections-log skill is not available, skip this section and write as normal.
