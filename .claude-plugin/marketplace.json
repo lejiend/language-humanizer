@@ -1,0 +1,11 @@
+{
+  "name": "lejiend-skills",
+  "owner": { "name": "Lejiend" },
+  "plugins": [
+    {
+      "name": "language-humanizer",
+      "source": "./plugins/language-humanizer",
+      "description": "Rewrites text in a natural human voice, with Threads and LinkedIn variants"
+    }
+  ]
+}

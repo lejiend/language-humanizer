@@ -1,0 +1,5 @@
+{
+  "name": "language-humanizer",
+  "description": "Rewrites text in a natural human voice, with Threads and LinkedIn variants",
+  "version": "1.0.0"
+}
