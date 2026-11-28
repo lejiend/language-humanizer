@@ -1,4 +1,4 @@
-# Lejiend skills
+# Language Humanizer skills
 
 Agent Skills (SKILL.md format) by Lejiend for Claude, ChatGPT, Codex and Hermes.
 
