@@ -28,6 +28,13 @@ Built from the owner's corrections on 28 Nov 2026. Where a rule quotes the owner
 - English comes in as single words or short phrases inside a Malay sentence: decide, resign, try, improve, underestimate your skills, level, realistic.
 - Never "weh". The owner: "that's not me".
 
+## Replies
+- Replies carry "Bismillah", "insya Allah" and "alhamdulillah" where they fit.
+- "Bismillah" when the reply starts something: a first step, a new habit, a class about to begin.
+- "Insya Allah" for anything hoped for or still to come.
+- "Alhamdulillah" for a good result or something to be thankful for.
+- One or two in a reply. Never all three stacked, never in every sentence, and not beside a bare link.
+
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
 - Loose punctuation is fine. The last line can end without a full stop.
