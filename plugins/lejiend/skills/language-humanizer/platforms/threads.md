@@ -48,7 +48,7 @@ Built on 1 Dec 2026 from 59 replies the owner typed by hand between 29 Nov and 1
 The shapes of those replies are in the reply structure bank, `reference/reply-structure-bank.csv` in the Threads project: one row per structure, with the kind of comment it answers, its shape, its length and the owner's examples. Before writing, read the bank, pick the one structure that fits their comment, and write the reply in that shape. The structure decides the shape; this section decides the words. If no structure fits, do not invent one for an automated reply: leave the comment for the owner.
 
 ### The structures
-The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 1 Dec 2026, 19 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
+The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 1 Dec 2026, 20 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
 
 | Structure | Their comment | Shape | Length | Automated reply |
 |---|---|---|---|---|
@@ -71,19 +71,21 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 | `point-to-place` | Someone asks where to find something | [where it is] (+ the link, alone on its own line) | One line and a link | Yes, link rules apply |
 | `praise-then-benefit` | Someone shows work they made with a tool or AI | [one praise word]. bila [AI / the tool] handle [the tools, by the names people say], kita [what it frees us to do] je | One sentence | Yes |
 | `answer-each-point` | A comment that makes two points or worries, often half joke and half serious | [haha + agree with their first point, light]. [their second point, answered plainly in one short sentence]. [a short English takeaway, 3 to 4 words] | Three short sentences | Yes |
+| `happy-for-you` | Someone tells a long, happy story of their own experience | alhamdulillah [bagusnya + the whole thing they shared, in two or three words]. hehe. happy for you ! | 6 to 10 words | Yes |
 
 ### Shape
 - Match the weight of their comment. Praise, thanks or agreement gets one to five words: "betul setujuh", "mantap bang. alhamdulillah", "alhamdulillah tahniah !". More than half of the owner's replies are under ten words.
 - Start in lowercase and leave the last line without a full stop. A full stop only separates two thoughts.
 - Agree first, in a word, then add at most one thought: "hehe bold move. bagus lah you protect diri you daripada orang lain dapat free mark".
 - Go longer only when the person asked a real question or shared a problem. Then two or three short paragraphs with a blank line between, laying out the cases with "kalau ... kalau ...", and ending on what they can do.
+- A long comment does not earn a long reply (owner, 1 Dec 2026). When someone tells a long, happy story, be glad for them in under ten words: "alhamdulillah bagusnya experience you. hehe. happy for you !". Name the whole thing; do not pick out their details, retell the story or add advice.
 - Answer every point in their comment (owner, 1 Dec 2026). When a comment makes two points, give each one short sentence; do not answer the easy one and skip the other.
 - End on a plain takeaway, often a short English clause ("human touch still needed"). Not a tidy moral in formal Malay.
 - No formula. Do not open every reply with the same word, and do not attach a neat insight to every agreement. Often the agreement is the whole reply.
 
 ### Words
 - Openers the owner uses: betul, benar, setuju (also typed "setujuh", "stujuh"), mantap, bagus lah, faham, yaa boleh, true.
-- Laughing is typed: "haha", "hehe", "huhu", at the start or the end. Emoji are rare, about one reply in twenty.
+- Laughing is typed: "haha", "hehe", "huhu", at the start or the end, or alone as its own beat between two thoughts ("... experience you. hehe. happy for you !"). Emoji are rare, about one reply in twenty.
 - Address the person the way they come across: tuan, sifu, bro, bang, mate. Otherwise "you". First person is "saya".
 - "biasa" for "usually": "biasa intern/junior kena proactive".
 - Playful spellings in small doses: keje, kete, pon, jer, skali, camni, jugak, sapa.
@@ -126,6 +128,10 @@ Reply under someone else's post, 1 Dec 2026, half answered and too neat: "hahaha
 The owner's wording: "hahaha nama orang kita memang susah AI nak sebut betul2. graduan pon susah nak cari keje.  human touch still needed."
 
 What differs: both of their points get a sentence (the names, and the graduates looking for work), the ending is a plain English takeaway instead of a moral, "orang" and "memang" are spelled out, and the playful spellings are the owner's (betul2, pon, keje). Structure: `answer-each-point`.
+
+The owner's own reply, 1 Dec 2026, to a six-line comment about a good internship (new skills, a team that warmed up, a cookout before the last day): "alhamdulillah bagusnya experience you. hehe. happy for you !"
+
+What to copy: alhamdulillah first, one phrase for the whole story, the laugh on its own, a short English close, nine words in all. What an automated reply would wrongly do here: mention the drone or the gulai, sum up the story, or attach a lesson. Structure: `happy-for-you`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
