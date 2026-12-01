@@ -12,6 +12,16 @@ Built from the owner's corrections on 28 Nov 2026. Where a rule quotes the owner
 - Name the real cause, not the surface one. Example: in probation the worry comes from not being sure where you stand ("tak pasti, so anxious datang"), not from "KPI merah".
 - Widen who the reader can turn to where it is true: "manager or orang sekeliling", not the manager alone.
 
+## Wording inside a post (owner, 2 Dec 2026)
+From the owner's corrections on the struggle pillar drafts. Lines in quotes are the owner's own.
+
+- A receipt post about pay opens with "Slip", not "Resit": "Slip elaun intern you:", "Slip naik gaji RM300 you:". The owner: "this is looks more humanized and localized". "Resit" stays for something bought or paid for (kereta, an order, sewa, barang dapur).
+- A question the reader can copy is written the way they would really say it, with a little English, even if it asks two things at once: "as of now, okay ke semua hasil kerja saya, ada apa2 saya perlu improve ke". Not a neat one-liner like "apa satu benda yang i patut buat lain?". In a line said to a manager the speaker can be "saya".
+- A line quoted from an interviewer or a boss names the thing in the words that person would use: "Course you habiskan banyak, bagus. Tapi ada contoh you buat project secara praktikal ?". Say "project" and "praktikal", not the vague "satu benda yang you buat sendiri".
+- Keep the small joining words a person says out loud: "satu tanggungjawab yg kecik", not the clipped "satu tanggungjawab kecik".
+- Name what gets lighter or better: "dah ringan sikit beban you", not "dah ringan sikit untuk you".
+- The pattern across all five: where a draft is short and neat, the owner makes it a little longer and more specific. Do not trim a phrase until it sounds written.
+
 ## Length
 - Hook: one sentence.
 - Second paragraph: one or two sentences.
@@ -92,7 +102,19 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - Shorthand: utk, sbb, dgn, yg, org, kadang2, sama2, baik2. One or two in a reply, not stacked: "org kita mmg ... mcm ni ... yg" in one reply reads like a machine. "orang" and "memang" are usually spelled out.
 - More English than in a post. Joiners are "and", "but", "so", "then", and advice can carry a whole short English clause: "your concern is valid", "you need to deal with it". Leave the English loose. Do not tidy it into textbook English or formal Malay.
 - An exclamation mark sometimes has a space before it: "congrats !".
+- One plain verb for what a tool does: "AI handle blender", not "AI tulis script blender" (owner, 1 Dec 2026).
 - Plain verbs for what a tool does (owner, 1 Dec 2026): "handle", "buat", "settle". Not the technical step ("tulis script", "generate code"). Name tools the way people say them ("threejs", not "three.js"). The reader must get it in one read.
+
+### How to reply, by situation
+Wording the owner has fixed for a given kind of post or comment. Check this list before writing; when a situation matches, use the owner's words.
+
+| Their post or comment | Write | Never write | Owner said |
+|---|---|---|---|
+| A post giving tips, and the tips are good | "padu tips ni" | "tip padu" | 2 Dec 2026: "tip padu should replace with padu tips ni in the context of people post giving tips", "and it is consider as good tips" |
+
+- The row applies only when both parts hold. A post that gives no tips, or tips that are weak or wrong, does not get "padu tips ni".
+- It replaces those words only. Anything else in the reply follows the rest of this section.
+- Add a row each time the owner fixes the wording for a situation.
 
 ### Alhamdulillah, insya Allah and doa
 - "alhamdulillah" opens the reply when the person shares good news or says something kind: "alhamdulillah rezeki, bagus lah dapat supervisor yang begitu".
