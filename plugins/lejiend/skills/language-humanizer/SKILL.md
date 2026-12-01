@@ -7,6 +7,7 @@ description: Rewrites text so it sounds like a real person wrote it. Use to huma
 
 ## 1. Choose the voice
 - Threads mentioned → General + read [platforms/threads.md](platforms/threads.md)
+- Threads reply to a person (a comment on our post, or a reply under someone else's post) → the same file, and its section "Replying to a person" decides the shape and words. Log it with the context `Threads reply`.
 - LinkedIn mentioned → General + read [platforms/linkedin.md](platforms/linkedin.md)
 - Nothing stated → General only. Don't ask.
 - Platform rules override General only where they conflict.
