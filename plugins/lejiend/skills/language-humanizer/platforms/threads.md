@@ -146,7 +146,7 @@ Wording the owner has fixed for a given kind of post or comment. Check this list
 ### Alhamdulillah, insya Allah and doa
 - "alhamdulillah" opens the reply when the person shares good news or says something kind: "alhamdulillah rezeki, bagus lah dapat supervisor yang begitu".
 - "insya Allah" sits inside the sentence, next to the thing hoped for: "senang insya Allah dapat promotion".
-- A result promised by a tip is a hope, so it takes "insya Allah" in place of "terus" or "confirm" (owner, 2 Dec 2026): "insya Allah lagi tepat and cepat dapat apa yang u nak", not "terus lagi tepat dia ikut". End on what the reader gets, not on what the tool does.
+- A result promised by a tip is a hope, so it takes "insya Allah" in place of "terus" or "confirm" (owner, 2 Dec 2026): "insya Allah lagi tepat and cepat dapat apa yang you nak", not "terus lagi tepat dia ikut". End on what the reader gets, not on what the tool does.
 - A kind word gets a short doa back: "moga kata2 baik tu berbalik pada tuan juga insya Allah", "moga ditambahkan rezeki".
 - "Bismillah" does not appear in the owner's replies to people. It belongs to thread parts that start a step.
 
@@ -157,7 +157,7 @@ Wording the owner has fixed for a given kind of post or comment. Check this list
 - Asks plainly when a term is not clear: "what is COGS".
 
 ### Kept from the written rules
-- Second person stays "you". The owner sometimes types "u" by hand ("thank u !"), but the 28 Nov rule "you only" stands until the owner changes it.
+- Second person is "you", never "u", in replies as in posts. The owner sometimes types "u" by hand ("thank u !"); asked about it on 2 Dec 2026, the owner answered "You only". Where an owner example below was typed with "u", it is shown with "you".
 - An automated reply never tags another account, never states a price and never adds a link beyond the link rules. The owner does these by hand.
 
 ### Example
@@ -239,9 +239,9 @@ What differs: the reason is given ("sebab AI lebih mudah faham"), then why it is
 
 Reply under a post about briefing AI properly, 2 Dec 2026: "setuju. bagi sekali contoh output yg u nak, terus lagi tepat dia ikut."
 
-The owner's wording: "setuju. bagi sekali contoh output yg u nak, insya Allah lagi tepat and cepat dapat apa yang u nak"
+The owner's wording: "setuju. bagi sekali contoh output yg you nak, insya Allah lagi tepat and cepat dapat apa yang you nak"
 
-What differs: "insya Allah" in place of "terus", two gains joined by "and", the ending is what the reader gets, and no full stop. The owner typed "u" by hand; an automated reply writes "you". Structure: `agree-add-tip-gain`.
+What differs: "insya Allah" in place of "terus", two gains joined by "and", the ending is what the reader gets, and no full stop. Shown with "you": the owner typed "u" by hand, then confirmed "You only". Structure: `agree-add-tip-gain`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
