@@ -58,7 +58,7 @@ Built on 1 Dec 2026 from 59 replies the owner typed by hand between 29 Nov and 1
 The shapes of those replies are in the reply structure bank, `reference/reply-structure-bank.csv` in the Threads project: one row per structure, with the kind of comment it answers, its shape, its length and the owner's examples. Before writing, read the bank, pick the one structure that fits their comment, and write the reply in that shape. The structure decides the shape; this section decides the words. If no structure fits, do not invent one for an automated reply: leave the comment for the owner.
 
 ### The structures
-The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 1 Dec 2026, 20 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
+The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 21 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
 
 | Structure | Their comment | Shape | Length | Automated reply |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 | `praise-then-benefit` | Someone shows work they made with a tool or AI | [one praise word]. bila [AI / the tool] handle [the tools, by the names people say], kita [what it frees us to do] je | One sentence | Yes |
 | `answer-each-point` | A comment that makes two points or worries, often half joke and half serious | [haha + agree with their first point, light]. [their second point, answered plainly in one short sentence]. [a short English takeaway, 3 to 4 words] | Three short sentences | Yes |
 | `happy-for-you` | Someone tells a long, happy story of their own experience | alhamdulillah [bagusnya + the whole thing they shared, in two or three words]. hehe. happy for you ! | 6 to 10 words | Yes |
+| `agree-add-option` | Someone shares the tools or setup they use to get started | [agree word], [their setup] dah cukup dah utk start. [one more thing] pun boleh [an easier option] kalau [their likely excuse] (+ one emoji) | Two short sentences | Yes |
 
 ### Shape
 - Match the weight of their comment. Praise, thanks or agreement gets one to five words: "betul setujuh", "mantap bang. alhamdulillah", "alhamdulillah tahniah !". More than half of the owner's replies are under ten words.
@@ -99,6 +100,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - Address the person the way they come across: tuan, sifu, bro, bang, mate. Otherwise "you". First person is "saya".
 - "biasa" for "usually": "biasa intern/junior kena proactive".
 - Playful spellings in small doses: keje, kete, pon, jer, skali, camni, jugak, sapa.
+- Spoken particles are doubled the way people say them (owner, 2 Dec 2026): "combo tu dah cukup dah utk start", not "dah cukup utk start". Same for "dah siap dah", "dah okay dah". One "dah" reads written.
 - Shorthand: utk, sbb, dgn, yg, org, kadang2, sama2, baik2. One or two in a reply, not stacked: "org kita mmg ... mcm ni ... yg" in one reply reads like a machine. "orang" and "memang" are usually spelled out.
 - More English than in a post. Joiners are "and", "but", "so", "then", and advice can carry a whole short English clause: "your concern is valid", "you need to deal with it". Leave the English loose. Do not tidy it into textbook English or formal Malay.
 - An exclamation mark sometimes has a space before it: "congrats !".
@@ -154,6 +156,12 @@ What differs: both of their points get a sentence (the names, and the graduates 
 The owner's own reply, 1 Dec 2026, to a six-line comment about a good internship (new skills, a team that warmed up, a cookout before the last day): "alhamdulillah bagusnya experience you. hehe. happy for you !"
 
 What to copy: alhamdulillah first, one phrase for the whole story, the laugh on its own, a short English close, nine words in all. What an automated reply would wrongly do here: mention the drone or the gulai, sum up the story, or attach a lesson. Structure: `happy-for-you`.
+
+Reply under someone else's post, 2 Dec 2026: "betui, combo tu dah cukup utk start. audio pun boleh guna AI voice kalau malas rakam 😄"
+
+The owner's wording: "betui, combo tu dah cukup dah utk start. audio pun boleh guna AI voice kalau malas rakam 😄"
+
+What differs: one more "dah". The rest stayed: agree in a word, tell them what they have is enough, then one easier option with one emoji. Structure: `agree-add-option`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
