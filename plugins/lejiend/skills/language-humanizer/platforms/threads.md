@@ -58,7 +58,7 @@ Built on 1 Dec 2026 from 59 replies the owner typed by hand between 29 Nov and 1
 The shapes of those replies are in the reply structure bank, `reference/reply-structure-bank.csv` in the Threads project: one row per structure, with the kind of comment it answers, its shape, its length and the owner's examples. Before writing, read the bank, pick the one structure that fits their comment, and write the reply in that shape. The structure decides the shape; this section decides the words. If no structure fits, do not invent one for an automated reply: leave the comment for the owner.
 
 ### The structures
-The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 27 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
+The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 28 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
 
 | Structure | Their comment | Shape | Length | Automated reply |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 | `laugh-respect-reason` | A funny post from someone who went the extra mile at their work | hahaha respect 😂 . [the thing they did] jer lah boleh [what it lets them see or get] | One line after the laugh | Yes |
 | `nice-finally-released` | Someone shares that a feature they were waiting for is now out | nice boss, akhirnya it release. [the one thing they liked about it, in loose spoken words] memang senang. | Two short sentences | Yes |
 | `agree-split-gain` | Someone shares how they are trying to cut cost or effort with a different tool | [agree word]. [light work] bagi [the cheap option], yg [heavy] baru guna [the costly option]. [the gain, in two words]. | Three short pieces | Yes |
+| `agree-tapi-reason` | A funny complaint about something that is in fact worth doing | [haha + agree + emoji] tapi [the other side] sebab [the plain reason]. [why that is so, in a second sentence that can end in an English clause] | Two sentences, the second one longer | Yes |
 
 ### Shape
 - Match the weight of their comment. Praise, thanks or agreement gets one to five words: "betul setujuh", "mantap bang. alhamdulillah", "alhamdulillah tahniah !". More than half of the owner's replies are under ten words.
@@ -98,6 +99,8 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - A long comment does not earn a long reply (owner, 1 Dec 2026). When someone tells a long, happy story, be glad for them in under ten words: "alhamdulillah bagusnya experience you. hehe. happy for you !". Name the whole thing; do not pick out their details, retell the story or add advice.
 - Answer every point in their comment (owner, 1 Dec 2026). When a comment makes two points, give each one short sentence; do not answer the easy one and skip the other.
 - End on a plain takeaway, often a short English clause ("human touch still needed"). Not a tidy moral in formal Malay.
+- Short is not always right (owner, 2 Dec 2026). When the reply pushes back with "tapi" and there is a real reason behind it, give the reason with "sebab", then one more sentence on why it is so: "tapi bila jargon dah faham, banyak masalah boleh settle sebab AI lebih mudah faham. cara AI faham bukan macam manusia, AI lagi okay bila kita ada technical words for it sebab it become much more precise." A clever short line ("separuh masalah dah settle.") leaves the reader without the reason.
+- No made-up fraction or figure: "banyak masalah", not "separuh masalah".
 - No formula. Do not open every reply with the same word, and do not attach a neat insight to every agreement. Often the agreement is the whole reply.
 
 ### Words
@@ -225,6 +228,12 @@ Reply under a post about trying cheaper AI models, 2 Dec 2026: "betui. task ring
 The owner's wording: "betui. task ringan bagi model murah, yg berat baru guna model mahal. jimat kos."
 
 What differs: only the close. "jimat kos" names the gain; "kos turun banyak" claimed how big it is. Structure: `agree-split-gain`.
+
+Reply under a funny post about teaching coding jargon to non-coders, 2 Dec 2026: "hahaha betul 😂 tapi bila jargon dah faham, separuh masalah dah settle."
+
+The owner's wording: "hahaha betul 😂 tapi bila jargon dah faham, banyak masalah boleh settle sebab AI lebih mudah faham. cara AI faham bukan macam manusia, AI lagi okay bila kita ada technical words for it sebab it become much more precise."
+
+What differs: the reason is given ("sebab AI lebih mudah faham"), then why it is so, running into English. "separuh" became "banyak". The opening stayed. Structure: `agree-tapi-reason`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
