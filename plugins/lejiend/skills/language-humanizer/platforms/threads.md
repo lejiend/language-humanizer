@@ -102,6 +102,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - "biasa" for "usually": "biasa intern/junior kena proactive".
 - Playful spellings in small doses: keje, kete, pon, jer, skali, camni, jugak, sapa.
 - Match the poster's language (owner, 2 Dec 2026). An English post gets a reply that is mostly English with Malay joiners (guna, kalau, dah, lagi): "small data guna excel and power query consider good enough already. kalau data dah start besar start to use sql lagi better." A Malay post gets the usual mix.
+- When the poster uses an abstract word, say what it means for the person instead of translating it (owner, 2 Dec 2026): their post said "integrated dengan kerja harian"; the reply says "tak mudahkan kerja harian", not "tak masuk dgn kerja harian".
 - Do not translate an English idiom into Malay: "dua2 okay", not "dua2 ada tempat" (both have their place).
 - Give one condition, not two joined by "atau": "kalau data dah start besar", not "data besar atau kena ulang selalu".
 - Spoken particles are doubled the way people say them (owner, 2 Dec 2026): "combo tu dah cukup dah utk start", not "dah cukup utk start". Same for "dah siap dah", "dah okay dah". One "dah" reads written.
@@ -172,6 +173,12 @@ Reply under an English post asking SQL or Excel, 2 Dec 2026: "dua2 ada tempat. d
 The owner's wording: "dua2 okay. small data guna excel and power query consider good enough already. kalau data dah start besar start to use sql lagi better."
 
 What differs: English first because the poster wrote in English, "dua2 okay" instead of a translated idiom, one condition instead of two, and the loose Manglish left as it is. Structure: `both-okay-then-when`.
+
+Reply under someone else's post about which AI is best, 2 Dec 2026: "setuju. tool paling power pun tak guna kalau tak masuk dgn kerja harian."
+
+The owner's wording: "setuju. tool paling power pun tak guna kalau tak mudahkan kerja harian."
+
+What differs: "mudahkan" says what the tool does for the person; "masuk dgn" was a literal carry-over of the poster's word "integrated". The shape stayed: agree in a word, then one plain reason. Structure: `agree-reason`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
