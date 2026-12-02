@@ -58,7 +58,7 @@ Built on 1 Dec 2026 from 59 replies the owner typed by hand between 29 Nov and 1
 The shapes of those replies are in the reply structure bank, `reference/reply-structure-bank.csv` in the Threads project: one row per structure, with the kind of comment it answers, its shape, its length and the owner's examples. Before writing, read the bank, pick the one structure that fits their comment, and write the reply in that shape. The structure decides the shape; this section decides the words. If no structure fits, do not invent one for an automated reply: leave the comment for the owner.
 
 ### The structures
-The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 22 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
+The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 23 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
 
 | Structure | Their comment | Shape | Length | Automated reply |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 | `happy-for-you` | Someone tells a long, happy story of their own experience | alhamdulillah [bagusnya + the whole thing they shared, in two or three words]. hehe. happy for you ! | 6 to 10 words | Yes |
 | `agree-add-option` | Someone shares the tools or setup they use to get started | [agree word], [their setup] dah cukup dah utk start. [one more thing] pun boleh [an easier option] kalau [their likely excuse] (+ one emoji) | Two short sentences | Yes |
 | `both-okay-then-when` | A 'which one, A or B' question, where both are fine and it depends on the case | dua2 okay. [small case] guna [A] consider good enough already. kalau [the one thing that changes] start to use [B] lagi better. | Three short sentences | Yes |
+| `agree-echo-their-points` | A longer post that argues a point and lists the specifics behind it | [agree word]. [their main point, naming the same things they listed] tu semua dah cukup. [their exception, as a short action] bila perlu jer. | Two short sentences after the agree word | Yes |
 
 ### Shape
 - Match the weight of their comment. Praise, thanks or agreement gets one to five words: "betul setujuh", "mantap bang. alhamdulillah", "alhamdulillah tahniah !". More than half of the owner's replies are under ten words.
@@ -103,6 +104,8 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - Playful spellings in small doses: keje, kete, pon, jer, skali, camni, jugak, sapa.
 - Match the poster's language (owner, 2 Dec 2026). An English post gets a reply that is mostly English with Malay joiners (guna, kalau, dah, lagi): "small data guna excel and power query consider good enough already. kalau data dah start besar start to use sql lagi better." A Malay post gets the usual mix.
 - When the poster uses an abstract word, say what it means for the person instead of translating it (owner, 2 Dec 2026): their post said "integrated dengan kerja harian"; the reply says "tak mudahkan kerja harian", not "tak masuk dgn kerja harian".
+- Name the specifics the poster listed, not a vague sum-up (owner, 2 Dec 2026): "satu agent yang cukup context, tools and, mcp tu semua dah cukup", not "satu agent yg cukup tools dah boleh settle banyak benda". The reply hands their own points back shorter and adds no new claim.
+- Small word choices from the same correction: "jer" rather than "je" to close a reply, "pecahkan" rather than "pecah", and no "memang" where it adds nothing.
 - Do not translate an English idiom into Malay: "dua2 okay", not "dua2 ada tempat" (both have their place).
 - Give one condition, not two joined by "atau": "kalau data dah start besar", not "data besar atau kena ulang selalu".
 - Spoken particles are doubled the way people say them (owner, 2 Dec 2026): "combo tu dah cukup dah utk start", not "dah cukup utk start". Same for "dah siap dah", "dah okay dah". One "dah" reads written.
@@ -179,6 +182,12 @@ Reply under someone else's post about which AI is best, 2 Dec 2026: "setuju. too
 The owner's wording: "setuju. tool paling power pun tak guna kalau tak mudahkan kerja harian."
 
 What differs: "mudahkan" says what the tool does for the person; "masuk dgn" was a literal carry-over of the poster's word "integrated". The shape stayed: agree in a word, then one plain reason. Structure: `agree-reason`.
+
+Reply under a post arguing one capable agent beats many, 2 Dec 2026: "betui. satu agent yg cukup tools dah boleh settle banyak benda. pecah jadi multi agent bila memang perlu je."
+
+The owner's wording: "betui. satu agent yang cukup context, tools and, mcp tu semua dah cukup. pecahkan jadi multi agent bila perlu jer."
+
+What differs: the poster's own list (context, tools, mcp) is named instead of summed up, "tu semua dah cukup" closes the point, and the last line is shorter ("bila perlu jer"). Structure: `agree-echo-their-points`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
