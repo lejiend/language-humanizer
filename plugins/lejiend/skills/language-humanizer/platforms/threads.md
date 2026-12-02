@@ -58,7 +58,7 @@ Built on 1 Dec 2026 from 59 replies the owner typed by hand between 29 Nov and 1
 The shapes of those replies are in the reply structure bank, `reference/reply-structure-bank.csv` in the Threads project: one row per structure, with the kind of comment it answers, its shape, its length and the owner's examples. Before writing, read the bank, pick the one structure that fits their comment, and write the reply in that shape. The structure decides the shape; this section decides the words. If no structure fits, do not invent one for an automated reply: leave the comment for the owner.
 
 ### The structures
-The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 29 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
+The same structures as the bank, kept here so the humanizer has them when the bank file is not at hand (copied 2 Dec 2026, 30 structures). The bank holds the owner's examples and is the newer word if the two differ; when a structure is added or changed there, update this table too.
 
 | Structure | Their comment | Shape | Length | Automated reply |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 | `agree-split-gain` | Someone shares how they are trying to cut cost or effort with a different tool | [agree word]. [light work] bagi [the cheap option], yg [heavy] baru guna [the costly option]. [the gain, in two words]. | Three short pieces | Yes |
 | `agree-tapi-reason` | A funny complaint about something that is in fact worth doing | [haha + agree + emoji] tapi [the other side] sebab [the plain reason]. [why that is so, in a second sentence that can end in an English clause] | Two sentences, the second one longer | Yes |
 | `agree-add-tip-gain` | A post giving advice on how to do something, where you can add one more tip | [agree word]. [one more tip, as a small action], insya Allah lagi [gain] and [gain] dapat [what the reader wants] | One sentence after the agree word | Yes |
+| `haha-affirm-why` | A light post where someone shares a setting or choice they made, half joking | hahaha [their choice] tu memang okay dah. kalau [the opposite case] nanti dia dah mula [what goes wrong] sebab [the plain reason]. | Two sentences | Yes |
 
 ### Shape
 - Match the weight of their comment. Praise, thanks or agreement gets one to five words: "betul setujuh", "mantap bang. alhamdulillah", "alhamdulillah tahniah !". More than half of the owner's replies are under ten words.
@@ -123,6 +124,9 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - Keep an English tech word in English (owner, 2 Dec 2026): "coordination", never "koordinasi". The same goes for session, release, prompt, result.
 - Leave a spoken sentence loose: "ada satu tu dia ada coordination memang senang". Do not tighten it into a neat description like "ada satu session pegang koordinasi tu memang senang".
 - Close on the gain in two plain words and claim no size for it (owner, 2 Dec 2026): "jimat kos", not "kos turun banyak". "banyak", "laju gila", "confirm" are results a reply cannot promise.
+- "okay" does the work of safe, fine and enough (owner, 2 Dec 2026): "300k tu memang okay dah", not "memang selamat".
+- Keep the joining words of speech: "kalau context panjang sangat nanti dia dah mula lupa", not the clipped "context panjang sangat dia mula lupa".
+- When a reply says something goes wrong, say why with "sebab" instead of closing on an emoji: "sebab lebih size memory limit". The owner added a "sebab" reason to two replies on 2 Dec 2026.
 - Do not translate an English idiom into Malay: "dua2 okay", not "dua2 ada tempat" (both have their place).
 - Give one condition, not two joined by "atau": "kalau data dah start besar", not "data besar atau kena ulang selalu".
 - Spoken particles are doubled the way people say them (owner, 2 Dec 2026): "combo tu dah cukup dah utk start", not "dah cukup utk start". Same for "dah siap dah", "dah okay dah". One "dah" reads written.
@@ -242,6 +246,12 @@ Reply under a post about briefing AI properly, 2 Dec 2026: "setuju. bagi sekali 
 The owner's wording: "setuju. bagi sekali contoh output yg you nak, insya Allah lagi tepat and cepat dapat apa yang you nak"
 
 What differs: "insya Allah" in place of "terus", two gains joined by "and", the ending is what the reader gets, and no full stop. Shown with "you": the owner typed "u" by hand, then confirmed "You only". Structure: `agree-add-tip-gain`.
+
+Reply under a light post about a context limit setting, 2 Dec 2026: "hahaha 300k tu memang selamat. context panjang sangat dia mula lupa benda awal2 😂"
+
+The owner's wording: "hahaha 300k tu memang okay dah. kalau context panjang sangat nanti dia dah mula lupa benda awal2 sebab lebih size memory limit."
+
+What differs: "okay dah" instead of "selamat", the joining words are back ("kalau ... nanti dia dah mula"), a "sebab" reason replaces the closing emoji. Structure: `haha-affirm-why`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
