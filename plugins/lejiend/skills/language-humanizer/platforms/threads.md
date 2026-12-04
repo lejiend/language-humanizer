@@ -22,6 +22,21 @@ From the owner's corrections on the struggle pillar drafts. Lines in quotes are 
 - Name what gets lighter or better: "dah ringan sikit beban you", not "dah ringan sikit untuk you".
 - The pattern across all five: where a draft is short and neat, the owner makes it a little longer and more specific. Do not trim a phrase until it sounds written.
 
+## Hooks and offers in a post (owner, 1 to 4 Dec 2026)
+From the owner's corrections on posts that lead to an offer or to something free. Lines in quotes are the owner's own.
+
+- A hook can name the reader's exact situation and end on "this is for you": "Kalau you tengah penat hantar banyak resume apply job, this is for you". The owner put it in place of "you tak sorang" (1 Dec 2026: "use this hook").
+- The main post stays on the struggle only. The offer, the class and the how-it-works go in the reply. The owner: "this section should focus only on struggles only", "promote automation at the reply section".
+- Do not polish a raw line of the owner's into a tidy contrast. The owner swapped "Penat tu bukan sebab you malas. Penat sebab..." for "Exhausted and sapa jer penat hantar banyak tapi tak email sunyi sepi".
+- Say the thing plainly before the pointer to the comment: "Sebenarnya ada cara nak automate ni. Berminat? See comment", not the vaguer "Ada cara nak ringankan".
+- When the thing is free, say so right before the pointer, in the owner's spelling: "Berminat? Free jer taw! See comment". Keep "jer" and "taw" as typed.
+- An event reply under a post can open with "Btw we have": "Btw we have automation apply job class".
+- Posts for business owners stay very short. The owner: "business owner dont like reading a lot". Main post about 30 words, comment about 30 words, one link.
+- When a post goes with a video, the post does not explain how the thing works (no "6 soalan", no steps). The owner: "those are all belongs to video". The post says what it is, that it is free, and where to get it.
+- The link sits in its own reply lower in the chain, never in the first comment. The first comment ties back to the struggle in the main post (the owner lived it too, and what changed) before anything is offered. The owner: "the link should be at reply section. cannot be at the top. and it should have some struggle relation".
+- A hook that brings back something already posted, such as a government initiative, opens with "Ramai masih terlepas info yang ...", not "Reminder: ramai masih tak tahu ..." (owner, 4 Dec 2026, who gave the opening and said "this is better"): "Ramai masih terlepas info yang kerajaan bagi tools AI PERCUMA 3 bulan !". No "Reminder:" label in front.
+- When the main post leaves a group out (an age limit, a field), the last line can speak to that group and send them to the reply, in place of a closing action line (owner, 4 Dec 2026): "utk yang atas 30 pon ada sebenarnya, refer reply". The reply then gives what there is for them and points to the owner's earlier post about it. Only when it is true and checked.
+
 ## Length
 - Hook: one sentence.
 - Second paragraph: one or two sentences.
@@ -106,6 +121,11 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - No formula. Do not open every reply with the same word, and do not attach a neat insight to every agreement. Often the agreement is the whole reply.
 
 ### Words
+- Stick to the post's language (owner, 4 Dec 2026: "the best is try to stick to post's language"). This is the first check on every reply, before the smaller word rules below. Three parts:
+  - Their language: an English post gets a mostly English reply, a Malay post gets the usual mix.
+  - Their words: for the thing, the tool, the person and the skill, reuse the exact word they wrote. They wrote "motion artist", so "mata artis tu", not "mata seni tu". They wrote "prompt", so "prompt", not "soalan". Do not translate their word into Malay, into English, or into a more formal or more clever synonym.
+  - Their spelling of a name or tool, when they use the common one.
+  - Before posting, read the reply against their post: every noun that points at something in their post should be a word they used. The owner's voice still decides the rest (openers, particles, "you" and "saya", shorthand), and the owner's fixed wordings in "How to reply, by situation" still win.
 - Openers the owner uses: betul, benar, setuju (also typed "setujuh", "stujuh"), mantap, bagus lah, faham, yaa boleh, true.
 - Laughing is typed: "haha", "hehe", "huhu", at the start or the end, or alone as its own beat between two thoughts ("... experience you. hehe. happy for you !"). Emoji are rare, about one reply in twenty.
 - Address the person the way they come across: tuan, sifu, bro, bang, mate. Otherwise "you". First person is "saya".
@@ -121,6 +141,7 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 - Do not guess a title for the poster from a name or a photo (owner, 2 Dec 2026): "hahaha respect", not "hahaha respect puan". Use tuan, sifu, bro, bang only when the person comes across that way in their own words.
 - Name the thing plainly and say who the sentence is about: "dalam exam jer lah boleh tengok student betul2 faham ke tak", not "dalam dewan je la boleh tengok betul2 faham ke tak".
 - "jer" and "jer lah" are the owner's forms in a reply, not "je" and "je la" (corrected twice on 2 Dec 2026).
+- Keep the word the person uses for who they are (owner, 4 Dec 2026): "artis" when they say artis or artist, never "seni" or "seniman". One case of "Stick to the post's language" above.
 - Keep an English tech word in English (owner, 2 Dec 2026): "coordination", never "koordinasi". The same goes for session, release, prompt, result.
 - Leave a spoken sentence loose: "ada satu tu dia ada coordination memang senang". Do not tighten it into a neat description like "ada satu session pegang koordinasi tu memang senang".
 - Close on the gain in two plain words and claim no size for it (owner, 2 Dec 2026): "jimat kos", not "kos turun banyak". "banyak", "laju gila", "confirm" are results a reply cannot promise.
@@ -142,9 +163,11 @@ Wording the owner has fixed for a given kind of post or comment. Check this list
 | Their post or comment | Write | Never write | Owner said |
 |---|---|---|---|
 | A post giving tips, and the tips are good | "padu tips ni" | "tip padu" | 2 Dec 2026: "tip padu should replace with padu tips ni in the context of people post giving tips", "and it is consider as good tips" |
+| The person calls themselves, or their work, "artis" or "artist" (motion artist, 3D artist, digital artist) | "artis": "mata artis tu" | "seni", "seniman", "mata seni" | 4 Dec 2026: "mention artis instead of seni when people said artis" |
 
 - The row applies only when both parts hold. A post that gives no tips, or tips that are weak or wrong, does not get "padu tips ni".
 - It replaces those words only. Anything else in the reply follows the rest of this section.
+- The "artis" row is about the word for the person and their eye or skill. When they say artis or artist, hand that same word back; do not swap it for the Malay "seni" or "seniman", even when their post also has "seniman" in it.
 - Add a row each time the owner fixes the wording for a situation.
 
 ### Alhamdulillah, insya Allah and doa
@@ -170,6 +193,14 @@ Automated reply, 1 Dec 2026, too tidy: "Thank you tolong up kan, alhamdulillah."
 The owner's own reply to the same kind of comment: "alhamdulillah thank u !"
 
 What differs: lowercase start, alhamdulillah first, no full stop, no extra clause.
+
+Reply under someone else's post, 2 Dec 2026, wrong word for the person. Their post: a first try at making a video with Claude, saying they still need to improve their eye "as video editor, motion artist, seniman".
+
+Automated reply: "tahniah boss, first try dah ok. mata seni tu yg AI tak boleh ganti, tu kelebihan u."
+
+The owner, 4 Dec 2026: "mention artis instead of seni when people said artis". So "mata artis tu". Then, as the general rule: "the best is try to stick to post's language".
+
+What else in that reply breaks this section (Claude's reading, not the owner's words): "boss" is a guessed title, "ok" is not spelled out, "u" should be "you", one "dah" reads written, and "yg AI tak boleh ganti" is a tidy moral added to a congrats. In the `congrats` shape with one thought it would be: "tahniah, first try dah okay dah. mata artis tu lah kelebihan you"
 
 Reply under someone else's post, 1 Dec 2026, too technical: "kemas. bila AI tulis script blender dan three.js, kita fokus kat idea je."
 
