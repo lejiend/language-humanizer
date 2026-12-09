@@ -21,6 +21,7 @@ From the owner's corrections on the struggle pillar drafts. Lines in quotes are 
 - Keep the small joining words a person says out loud: "satu tanggungjawab yg kecik", not the clipped "satu tanggungjawab kecik".
 - Name what gets lighter or better: "dah ringan sikit beban you", not "dah ringan sikit untuk you".
 - The pattern across all five: where a draft is short and neat, the owner makes it a little longer and more specific. Do not trim a phrase until it sounds written.
+- Something the reader builds or makes is "simple", not "kecik" (owner, 9 Dec 2026, who changed "satu benda kecik" to "satu benda simple"): "Build satu benda simple", not "Build satu benda kecik". "kecik" stays where the owner typed it themselves, as in "satu tanggungjawab yg kecik" above.
 
 ## Hooks and offers in a post (owner, 1 to 4 Dec 2026)
 From the owner's corrections on posts that lead to an offer or to something free. Lines in quotes are the owner's own.
