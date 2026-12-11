@@ -108,6 +108,10 @@ The same structures as the bank, kept here so the humanizer has them when the ba
 | `agree-tapi-reason` | A funny complaint about something that is in fact worth doing | [haha + agree + emoji] tapi [the other side] sebab [the plain reason]. [why that is so, in a second sentence that can end in an English clause] | Two sentences, the second one longer | Yes |
 | `agree-add-tip-gain` | A post giving advice on how to do something, where you can add one more tip | [agree word]. [one more tip, as a small action], insya Allah lagi [gain] and [gain] dapat [what the reader wants] | One sentence after the agree word | Yes |
 | `haha-affirm-why` | A light post where someone shares a setting or choice they made, half joking | hahaha [their choice] tu memang okay dah. kalau [the opposite case] nanti dia dah mula [what goes wrong] sebab [the plain reason]. | Two sentences | Yes |
+| `how-to-start-learning` | Someone asks how to start learning Claude or AI, or says it feels too hard or too advanced to start ("macam mana nak belajar", "senang ke susah", "takut nak start", "how to start") | tak susah pun, cuma ramai terus nak buat benda besar, tu yang rasa takut nak start. Blank line. kalau baru nak cuba, boleh start dengan satu benda simple utk diri sendiri dulu. [an example in their own words]. free plan pun dah cukup dah, cerita jer apa you nak macam borak dengan kawan. Blank line. dah siap satu, baru tambah sikit2. bila stuck, copy paste error tu and tanya dia kenapa. insya Allah lama-lama you faham sendiri | Three short paragraphs | Yes |
+| `worth-investing` | A business owner asks why they should pay for or invest in Claude or AI | tak perlu invest dulu pun, free plan dah cukup dah utk explore. Blank line. boleh start dengan satu benda simple yang repetitive (berulang). [two examples from their kind of business]. cerita jer kat Claude apa business you buat, macam borak dengan kawan. Blank line. kalau dah rasa jimat masa, baru consider invest. insya Allah you sendiri nampak worth ke tak | Three short paragraphs | Yes |
+
+The last two structures were added on 11 Dec 2026 from replies the owner approved and posted. They are not in the reply structure bank yet; add them there when the bank is at hand.
 
 ### Shape
 - Match the weight of their comment. Praise, thanks or agreement gets one to five words: "betul setujuh", "mantap bang. alhamdulillah", "alhamdulillah tahniah !". More than half of the owner's replies are under ten words.
@@ -165,6 +169,8 @@ Wording the owner has fixed for a given kind of post or comment. Check this list
 |---|---|---|---|
 | A post giving tips, and the tips are good | "padu tips ni" | "tip padu" | 2 Dec 2026: "tip padu should replace with padu tips ni in the context of people post giving tips", "and it is consider as good tips" |
 | The person calls themselves, or their work, "artis" or "artist" (motion artist, 3D artist, digital artist) | "artis": "mata artis tu" | "seni", "seniman", "mata seni" | 4 Dec 2026: "mention artis instead of seni when people said artis" |
+| Someone hopes for a patient teacher, or the reply says Claude can be one | "sifu yang penyabar": "Claude pun boleh jadi sifu yang penyabar" | "sifu yang sabar" | 11 Dec 2026: "sifu yang sabar -> sifu yang penyabar" |
+| A reply suggests the first task to hand to AI, in someone's work or business | "satu benda simple yang repetitive (berulang)" | "satu benda simple yang selalu makan masa you" | 11 Dec 2026: "boleh start dengan satu benda simple yang selalu makan masa you -> boleh start dengan satu benda simple yang repetitive (berulang)." |
 
 - The row applies only when both parts hold. A post that gives no tips, or tips that are weak or wrong, does not get "padu tips ni".
 - It replaces those words only. Anything else in the reply follows the rest of this section.
@@ -284,6 +290,56 @@ Reply under a light post about a context limit setting, 2 Dec 2026: "hahaha 300k
 The owner's wording: "hahaha 300k tu memang okay dah. kalau context panjang sangat nanti dia dah mula lupa benda awal2 sebab lebih size memory limit."
 
 What differs: "okay dah" instead of "selamat", the joining words are back ("kalau ... nanti dia dah mula"), a "sebab" reason replaces the closing emoji. Structure: `haha-affirm-why`.
+
+Replies the owner approved and posted on 11 Dec 2026, for people asking how to start with Claude. A real question earns three short paragraphs. They answer every worry in the post and end on what the reader gains, with no question at the end.
+
+Under a post asking whether learning Claude to build apps, trackers and games is easy or hard ("Senang ke susah sebenarnya?"):
+
+```
+tak susah pun, cuma ramai terus nak buat benda besar, tu yang rasa takut nak start
+
+kalau baru nak cuba, boleh start dengan satu benda simple utk diri sendiri dulu. contoh app track belanja atau quiz anak. free plan pun dah cukup dah, cerita jer apa you nak macam borak dengan kawan
+
+dah siap satu, baru tambah sikit2. bila stuck, copy paste error tu and tanya dia kenapa. insya Allah lama-lama you faham sendiri
+```
+
+What to copy: the poster's own words come back ("track", "apps", "takut nak start"), the real reason people get stuck is named (they jump into something big), and "free plan" answers whether it costs money. Structure: `how-to-start-learning`.
+
+Under a post from a self-described slow learner who can't follow the IT terms and hopes to meet a patient sifu. The owner changed "sifu yang sabar" to "sifu yang penyabar":
+
+```
+tak susah pun, slow learner pun boleh. cuma ramai terus nak buat benda besar, tu yang rasa takut nak start
+
+kalau baru nak cuba, boleh start dengan satu benda simple utk diri sendiri dulu. terms IT tu tak perlu hafal, cerita jer apa you nak dalam BM biasa macam borak dengan kawan. free plan pun dah cukup dah
+
+dah siap satu, baru tambah sikit2. bila jumpa terms yang tak faham, tanya dia maksud apa. Claude pun boleh jadi sifu yang penyabar, insya Allah lama-lama you faham sendiri
+```
+
+Structure: `how-to-start-learning`, with each worry in the post (slow learner, IT terms, sifu) answered in its own words.
+
+Under an English post, "How to start using claude for beginner?". Same shape, mostly English because the post is in English:
+
+```
+not hard actually, cuma most people terus nak build something big, so rasa takut nak start
+
+kalau baru nak start, try build one simple thing for yourself dulu, like an expense tracker or a quiz. free plan pun dah enough to start, just tell Claude what you want like chatting with a friend
+
+once dah siap satu, baru add more sikit2. bila stuck, copy paste the error and ask it why. insya Allah lama-lama you faham sendiri
+```
+
+Structure: `how-to-start-learning`.
+
+Under a post from a home-based solopreneur asking for a good reason to invest in Claude. The owner changed "satu benda simple yang selalu makan masa you" to "satu benda simple yang repetitive (berulang)":
+
+```
+tak perlu invest dulu pun, free plan dah cukup dah utk explore
+
+boleh start dengan satu benda simple yang repetitive (berulang). contoh balas soalan customer yang sama setiap hari, atau tulis caption produk. cerita jer kat Claude apa business you buat, macam borak dengan kawan
+
+kalau dah rasa jimat masa, baru consider invest. insya Allah you sendiri nampak worth ke tak
+```
+
+Structure: `worth-investing`.
 
 ## Formatting emoji and hashtags
 - Short paragraphs with a blank line between them.
