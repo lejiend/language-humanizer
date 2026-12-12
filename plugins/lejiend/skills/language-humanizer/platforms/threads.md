@@ -65,8 +65,8 @@ From the owner's corrections on posts that lead to an offer or to something free
 - No hype and no certainty about results: no "confirm", "guarantee", "mesti jadi", "wajib", "rugi kalau tak".
 - A reply that carries a link goes out 4 hours after the post, and only links that fit the post are used.
 
-## Replying to a person
-For a reply to someone's comment on our post, or a reply under someone else's post. Thread parts and link replies are not this: they follow "Replies" above.
+## Replying to a person (reply-crafter)
+For a reply to someone's comment on our post, or a reply under someone else's post. Thread parts and link replies are not this: they follow "Replies" above. The reply-threads skill calls this section "reply-crafter" and reads it before drafting any reply.
 
 Built on 1 Dec 2026 from 59 replies the owner typed by hand between 29 Nov and 1 Dec 2026, with every automated reply removed. The full sample is `reference/owner-manual-replies.md` in the Threads project. Read it before writing a reply. Lines in quotes below are the owner's own.
 
